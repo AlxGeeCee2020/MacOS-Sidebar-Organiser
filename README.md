@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35654964/README.md)
 # Sidebar Organiser
 
 **Take control of your Mac Finder sidebar.**
@@ -81,3 +80,11 @@ Developed by Alex G Cooney.
 The native icon override approach was informed by [SidebarFavorites](https://github.com/ivg-design/SidebarFavorites) by Ilya Gusinski (MIT licence). The current implementation is independently written in Objective-C. SwiftDraw is an optional external dependency and is not bundled.
 
 Sidebar Organiser is an independent utility and is not affiliated with Apple Inc.
+
+## Developer notes
+
+See [DEVELOPMENT.md](DEVELOPMENT.md) for detailed build instructions, data storage, safety limitations and the macOS test checklist. See [CHANGELOG.md](CHANGELOG.md) for version history.
+
+## Licence
+
+A distribution licence for Sidebar Organiser has not yet been selected. Third-party projects are credited above; their respective licences apply to their own code.
